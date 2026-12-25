@@ -1,0 +1,24 @@
+<!doctype html><html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Twiggy Genie · Food ordering assistant</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/logo.svg"><script src="/app.js" defer></script></head><body>
+<header><div class="wrap nav">
+<div class="logo"><img src="/logo.svg" width="42" height="42" alt="">Twiggy<span>Genie</span></div>
+<nav id="tabs"></nav><div class="account"><button id="location" title="Change city"></button><button id="login">Sign in</button></div>
+</div></header>
+<main class="wrap">
+<section id="main">
+<div id="chat"><div id="feed" aria-live="polite"></div>
+<div class="compose"><form id="composer"><button id="mic" type="button" title="Speak in English or Hinglish" aria-label="Speak"></button>
+<input id="text" autocomplete="off" maxlength="600" placeholder="Tell Genie what you’re craving…" aria-label="Order request" required><button id="send" aria-label="Send request" disabled></button></form>
+<div class="caption"><span id="safety"></span>Simulated orders only. No payments or deliveries.<button id="sound" title="Toggle spoken replies" aria-label="Spoken replies"></button></div></div></div>
+<div id="browse" hidden></div><div id="orders" hidden></div>
+</section>
+<aside><article><div class="row title"><h2 id="cartTitle"></h2><span id="count">0</span></div><div id="cart"></div></article>
+<article id="settings"></article>
+</aside>
+</main>
+<button id="cartJump" hidden>View cart</button>
+<dialog id="modal"><div class="row"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close"></button></div><form id="form"></form></dialog>
+<div id="notice" role="status" hidden></div>
+</body></html>

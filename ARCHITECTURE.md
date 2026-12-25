@@ -1,0 +1,2 @@
+# Architecture
+The Node HTTP adapter and the hosted Worker both call src/api.js. User state lives in SQLite locally and D1 remotely. The version column protects against conflicting writes. Tool inputs and outputs pass through Zod in src/mcp.js. src/commerce.js validates all price, quantity, availability and approval invariants. src/genie.js handles intent parsing and uses the same MCP server as external clients.

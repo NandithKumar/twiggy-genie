@@ -1,0 +1,3 @@
+/mcp   https://twiggy-genie-nk-26.fondzebu256.chatgpt.site/api/mcp  200!
+/api/* https://twiggy-genie-nk-26.fondzebu256.chatgpt.site/api/:splat  200!
+/health https://twiggy-genie-nk-26.fondzebu256.chatgpt.site/health  200!
